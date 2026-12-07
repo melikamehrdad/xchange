@@ -1,0 +1,13 @@
+name: xchange_backend
+publish_to: none
+environment:
+  sdk: ^3.11.5
+dependencies:
+  shelf: ^1.4.2
+  shelf_router: ^1.1.4
+  sqlite3: ^2.9.4
+  cryptography: ^2.7.0
+  crypto: ^3.0.6
+  dart_jsonwebtoken: ^3.2.0
+dev_dependencies:
+  test: ^1.25.0
